@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew Werner</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+            --heading-color: #0f172a;
+            --accent-color: #2563eb;
+            --card-bg: #ffffff;
+            --code-bg: #f1f5f9;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            color: var(--heading-color);
+            font-size: 2.75rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        .contact-info {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+
+        .contact-info a {
+            color: inherit;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--heading-color);
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 0.75rem;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        h3 {
+            color: var(--heading-color);
+            margin-bottom: 0.2rem;
+            font-size: 1.25rem;
+        }
+
+        .meta-text {
+            font-size: 0.95rem;
+            color: #64748b;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+        }
+
+        code {
+            background-color: var(--code-bg);
+            color: var(--heading-color);
+            padding: 0.2rem 0.4rem;
+            border-radius: 6px;
+            font-size: 0.9em;
+            font-family: inherit;
+            font-weight: 600;
+            border: 1px solid #e2e8f0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .education-block {
+            margin-bottom: 1.5rem;
+        }
+        
+        .education-block:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Andrew Werner</h1>
+        <div class="contact-info">
+            <a href="mailto:career@andrewwerner.com">career@andrewwerner.com</a> &nbsp;|&nbsp; 
+            <a href="tel:+16157689920">+1 (615) 768-9920</a> &nbsp;|&nbsp; 
+            United States & Europe Union
+        </div>
+    </header>
+
+    <section>
+        <h2>Experience</h2>
+        <h3>A Small Dog Treat Company</h3>
+        <span class="meta-text">Co-Founder | 2025 - Present</span>
+        <p>Currently serving in a passive advisory role. Working on a multi-national consulting firm so that I can continue to help my Co-Founder grow the company while abroad.</p>
+    </section>
+
+    <section>
+        <h2>Private Cloud Work</h2>
+        <ul>
+            <li>Building a distributed private cloud with root disk encryption and remote attestation to protect from BootKit malware (using <code>Kubernetes</code>, <code>Flatcar Container Linux</code>, <code>Clevis [TPM + Tang]</code>, and <code>Keylime</code>). I am interested in using hardware security modules (HSMs) and PKCS#11 to wrap data encryption keys (DEKs) with key encryption keys (KEKs) and storing them in a remote KMIP key management system.</li>
+            <li>Planning a monolithic repository for applications with static code analysis tooling (using <code>Git [Scalar, LFS, Forgejo]</code>, <code>Opengrep</code>).</li>
+            <li>Architecting CI/CD pipelines capable of monorepo scale (using <code>Nix</code>, <code>Bazel</code>, and <code>Argo</code>).</li>
+            <li>Creating containers with minimal attack surfaces, scanning them for vulnerabilities, signing them, and hosting them in a private repository (using <code>Docker/Podman</code>, <code>Canonical Rockcraft</code>, <code>Red Hat Universal Base Images</code>, <code>Trivy</code>, <code>Sigstore Cosign</code>, and <code>Artifact Hub</code>).</li>
+            <li>Securing my cloud (using <code>Wazuh SIEM/XDR</code>, <code>Suricata</code>, and <code>ClamAV</code> with additional YARA rules for ring 3/userland protection. Studying Tetragon policies for ring 0/kernel). I want a micro-cut shredder and Proton 1100 degaussing wand.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Programming</h2>
+        <p><code>Python</code>, <code>JavaScript/TypeScript</code>. I’m working in <code>Golang</code> on a private cloud provisioning tool with pivot automation capability. I’ve started using Google Gemini as a code assistant, but it’s too messy and so I am adopting <code>StrictDoc</code> for requirements management. Intent Layers interest me.</p>
+        <p>Inspired by Renaissance Technologies, I plan to sit for the Series 65 Investment Adviser exam, and I have been studying to write quantitative financial algorithms. Black box artificial intelligence models often produce errors. I prefer tractable probabilistic models.</p>
+        <p>I personally like the looks of <code>Interactive Brokers</code> for international securities, <code>Charles Schwab</code> for payment-for-order-flow routing, <code>Lightspeed</code> brokerage for co-location near exchanges (quantum clocks and the Open Compute Project’s Time Appliance are of interest), <code>Wedbush Securities</code> for clearing, and <code>Bank of New York</code> for custody. Investors’ Exchange (<code>IEX</code>) and their speed bump is also interesting because <code>Ultra Ethernet</code> network interface cards, <code>EDSFF</code> data storage, and custom application specific integrated circuits (<code>ASICs</code>) are expensive. <code>OpenSanctions</code> + fuzzy name matching, <code>Plaid</code> (KYC for investors), and <code>Middesk</code> (KYB for investments) are essential.</p>
+    </section>
+
+    <section>
+        <h2>Information Technology Proficiencies & Passions</h2>
+        <p><code>Microsoft Azure</code>, <code>Ubuntu</code> and <code>Debian</code>, <code>Arch Linux</code>, <code>Flatcar Container Linux</code>, <code>Keylime</code> (I rely on TPM2.0, but I’m interested in OpenTitan and RISC-V Silicon Root of Trust chips), I’m excited about the CHERI Alliance for confidential computing secure enclaves, <code>SQL</code> and <code>Postgres</code>, <code>Git</code> (including Scalar, LFS, Forgejo), <code>Kubernetes</code> (Kubeadm, k0s, Metal3 (Cluster API), containerd or CRI-O, runc/crun or Kata Containers, CoCo confidential containers, <code>Cilium/Hubble/Tetragon</code>, <code>Docker</code> or <code>Podman</code>, Canonical Rockcraft or Red Hat UBI, <code>Trivy</code>, <code>Notary</code>, <code>Harbor</code>), OpenStack <code>Barbican</code>, <code>KeyCloak</code>, <code>EJBCA</code> (certificate authority), <code>KubeVirt</code>, Zero Trust Networking & <code>Wireguard</code> (I prefer NetBird for NAT traversal on residential networks lacking port forwarding), <code>Nix</code>, <code>Argo</code>, <code>Just</code> & <code>Bazel</code> (BuildFarm enables distributed builds that Buck, cmake, and ninja lack).</p>
+    </section>
+
+    <section>
+        <h2>Learning & Exploration</h2>
+        <p>CISO Assistant, Prowler, VerifyWise, <code>React Native</code> (I personally prefer <code>Qwik</code> for its Google LightHouse scores), <code>PyTorch/AI</code>, <code>OpenAI Triton</code> (I wish SYCL was more popular), <code>Ray.io</code>, <code>MLflow</code>, <code>FerretDB</code>, <code>Valkey</code>, <code>NebulaGraph</code>, <code>Milvus</code>, <code>Prometheus/Thanos</code>, <code>Grafana</code>, <code>Apache Cassandra</code>, <code>Kafka</code>, <code>Flink</code>, <code>Spark</code>, <code>Airflow</code>, <code>Superset</code>, <code>Hudi</code>, <code>Presto</code>, <code>Velero</code>, <code>Kubewarden</code>, <code>OpenTelemetry</code>, <code>Genode</code> & <code>seL4</code>.</p>
+        <p>I am concerned with the cybersecurity infrastructure I see and advocate for trust and accountability. Hyperledger Fabric and chaincode seem to be useful for securing supply chains with immutable chains of custody.</p>
+    </section>
+
+    <section>
+        <h2>Design, Productivity & Business Administration Tools</h2>
+        <p><code>Taiga.io</code> for project management, <code>Penpot.io</code> for designing application prototypes, <code>Patriot Payroll</code>, <code>Twenty</code> for CRM, <code>Swetrix</code> for web analytics, <code>Tracardi</code> for customer segmentation, <code>Activepieces</code> for marketing automation (Node-RED is truly FOSS, but Activepieces is more convenient), <code>ListMonk</code> for newsletters, transactional emails and Fonoster-based SMS, <code>Documenso</code> for e-signatures, <code>Papermark</code> for document sharing/data/deal rooms, <code>Docmost</code> for team wikis with realtime collaboration, <code>NextCloud</code> for team drive/office suite, and <code>Odoo</code> for ERP back-office tasks that the other tools are not capable of.</p>
+        <p>For archiving, traditional banker’s boxes are not suitable to withstand our anthropogenic activities. I prefer 100% cotton paper printed by the Canon GX4020 with pigment ink (refilling ink tank printers is more affordable than replacing ink cartridges), stored in acid and lignin-free boxes and folders. For sustainable copy paper I prefer sugarcane fiber. ULINE, Southworth, and BAZIC Products are great. I trust Iron Mountain for offsite archiving.</p>
+    </section>
+
+    <section>
+        <h2>Education & Credentials</h2>
+        <div class="grid">
+            <div class="education-block">
+                <h3>Southern New Hampshire University, United States</h3>
+                <span class="meta-text">B.S. in Environmental Science (Data Analytics) | 2023 | GPA: 4.0</span>
+                <p>I learn best through peer-to-peer dialogue and an internet connection. I self-study and piece together information using ontology and epistemology. I am curious about both the humanities and the sciences. I enjoy creative writing and public speaking.</p>
+            </div>
+            
+            <div class="education-block">
+                <h3>Certifications & Honors</h3>
+                <ul>
+                    <li><strong>Microsoft Certified Azure Fundamentals (AZ-900)</strong> - 2024</li>
+                    <li><strong>National Society of Leadership and Success (Alpha Sigma Pi)</strong> - Member, 2023</li>
+                    <li><strong>Scouting America</strong> - Eagle Scout, 2017</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
