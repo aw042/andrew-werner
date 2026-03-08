@@ -148,11 +148,11 @@
     <section>
         <h2>Private Cloud Work</h2>
         <ul>
-            <li>Building a distributed private cloud with root disk encryption and remote attestation to protect from BootKit malware (using <code>Kubernetes</code>, <code>Flatcar Container Linux</code>, <code>Clevis [TPM + Tang]</code>, and <code>Keylime</code>). I am interested in using hardware security modules (HSMs) and PKCS#11 to wrap data encryption keys (DEKs) with key encryption keys (KEKs) and storing them in a remote KMIP key management system.</li>
+            <li>Building a distributed private cloud with root disk encryption and remote attestation to protect from BootKit malware (using <code>Kubernetes</code>, <code>Flatcar Container Linux</code>, <code>Clevis [TPM + Tang]</code>, and <code>Keylime</code>). I am interested in using hardware security modules (HSMs) and <code>PKCS#11</code> to wrap data encryption keys (DEKs) with key encryption keys (KEKs) and storing them in a remote key management system (KMIP).</li>
             <li>Planning a monolithic repository for applications with static code analysis tooling (using <code>Git [Scalar, LFS, Forgejo]</code>, <code>Opengrep</code>).</li>
             <li>Architecting CI/CD pipelines capable of monorepo scale (using <code>Nix</code>, <code>Bazel</code>, and <code>Argo</code>).</li>
             <li>Creating containers with minimal attack surfaces, scanning them for vulnerabilities, signing them, and hosting them in a private repository (using <code>Docker/Podman</code>, <code>Canonical Rockcraft</code>, <code>Red Hat Universal Base Images</code>, <code>Trivy</code>, <code>Sigstore Cosign</code>, and <code>Artifact Hub</code>).</li>
-            <li>Securing my cloud (using <code>Wazuh SIEM/XDR</code>, <code>Suricata</code>, and <code>ClamAV</code> with additional YARA rules for ring 3/userland protection. Studying Tetragon policies for ring 0/kernel). I want a micro-cut shredder and Proton 1100 degaussing wand.</li>
+            <li>Securing my cloud (using <code>Wazuh SIEM/XDR</code>, <code>Suricata</code>, and <code>ClamAV</code> with additional <code>YARA</code> rules for ring 3/userland protection. Studying Tetragon policies for ring 0/kernel. Fun fact: the ring paradigm comes from <code>Multics</code>). I want a <code>micro-cut shredder</code> and <code>Proton 1100 degaussing wand</code>.</li>
         </ul>
     </section>
 
