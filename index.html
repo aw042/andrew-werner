@@ -31,13 +31,28 @@
         header {
             text-align: center;
             margin-bottom: 3rem;
+            font-size: 1.1rem; /* Sets a consistent base size for the whole header */
+            line-height: 1.6;  /* Sets consistent line spacing */
         }
 
-        h1 {
-            color: var(--heading-color);
-            font-size: 2.75rem;
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.025em;
+        header p, header div {
+            margin: 0.5rem 0; /* Creates even spacing between your text blocks */
+            color: var(--text-color);
+        }
+
+        .contact-info {
+            color: var(--accent-color);
+            font-weight: 500;
+            margin: 1.5rem 0; /* Gives a little extra breathing room around your contact details */
+        }
+
+        .contact-info a {
+            color: inherit;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
         }
 
         section {
@@ -46,6 +61,15 @@
             border-radius: 12px;
             box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
             margin-bottom: 2rem;
+        }
+        
+        h1 {
+            color: var(--heading-color);
+            font-size: 2.75rem;
+            font-weight: 700; /* Ensures the name is boldly weighted */
+            margin-bottom: 0.25rem;
+            margin-top: 0;
+            letter-spacing: -0.025em;
         }
 
         h2 {
@@ -141,7 +165,7 @@
     <header>
         <h3>Andrew Stephen Werner</h3>
         <t>Technologist & Businessman (He/Him)</t>
-        <div class="centered-wrapper">
+        <div class="contact-info">
             <t><a href="mailto:andrew@andrewwerner.com" style="color: var(--text-color); text-decoration: none;">andrew@andrewwerner.com</a><br><a href="tel:+16157689920" style="color: var(--text-color); text-decoration: none;">+1 (615) 768-9920</a><br><a href="https://en.wikipedia.org/wiki/Pledge_of_Allegiance" style="color: var(--text-color); text-decoration: none;">🇺🇸 The United States of America</a> & <a href="https://en.wikipedia.org/wiki/Croatia" style="color: var(--text-color); text-decoration: none;">The Republic of Croatia 🇭🇷</a><br><t>#1259<br>1201 Kings Highway STE 2<br>Fairfield, CT 06824 United States</t></t>
         </div>
         <t><a href="https://www.bbc.com/travel/article/20180118-dalmatias-fjaka-state-of-mind" style="color: var(--text-color); text-decoration: none;">Fjaka</a>, <a href="https://www.bbc.com/travel/article/20251015-croatias-delightful-philosophy-of-slow-living" style="color: var(--text-color); text-decoration: none;">pomalo</a>, <a href="https://total-croatia-news.com/blog/polako/" style="color: var(--text-color); text-decoration: none;">polako</a><br>You may support me on <a href="https://ko-fi.com/andrewstephenwerner">Ko-fi</a>☕️</t>
