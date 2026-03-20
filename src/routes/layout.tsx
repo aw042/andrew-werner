@@ -19,8 +19,7 @@ export default component$(() => {
       </main>
       <footer style="text-align: center; margin-top: 4rem; padding-bottom: 2rem;">
         <p style="font-size: 0.9rem; color: #64748b;">
-            This site is CC0.<br/>
-            I wish you well.
+            This site is <a href="https://creativecommons.org/public-domain/cc0/">CC0</a>.
         </p>
       </footer>
     </div>
