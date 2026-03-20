@@ -15,6 +15,8 @@ export default function BusinessSection() {
       <p>
         For the nuts and bolts of running thrifty companies on a budget, I recommend <a href="https://www.patriotsoftware.com/payroll/"><code>Patriot Payroll</code></a> for payroll services and <a href="https://thatch.com"><code>Thatch</code></a> for Individual Coverage Health Reimbursement Arrangement (ICHRA) benefits management. For human resources management (HRM), I like <a href="https://horilla.com"><code>Horilla</code></a> because it supports <a href="https://en.wikipedia.org/wiki/Andrew_Grove">Andrew Grove</a>'s objectives and key results (OKRs).
       </p>
+
+      <img src="/images/IMG_2636.png" alt="Corporate structure diagram" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
       
       <p>
         For professional collaboration and development, I utilize <a href="https://weblate.org"><code>Weblate</code></a> for internationalization, <a href="https://taiga.io"><code>Taiga.io</code></a> for project management, and <a href="https://penpot.io"><code>Penpot.io</code></a> for designing application prototypes. I'm also exploring <a href="https://twenty.com"><code>Twenty</code></a> as a modern CRM solution.

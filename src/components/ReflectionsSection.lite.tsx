@@ -16,6 +16,9 @@ export default function ReflectionsSection() {
         <p>
           We all share the same environment, forming a mass <a href="https://en.wikipedia.org/wiki/Intelligentsia">intelligentsia</a>. I follow my curiosity to make sense of it all.
         </p>
+        
+        <img src="/images/butterfly-effect.png" alt="Butterfly effect" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
+        <img src="/images/intel-cycle.png" alt="Intelligence cycle" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
       </div>
       
       <div class="centered-wrapper">
@@ -33,6 +36,8 @@ export default function ReflectionsSection() {
         <p>
           My faith, hope, and charity emerge from the complexity of our relationships.
         </p>
+        
+        <img src="/images/IMG_6197.jpeg" alt="Possibility" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
       </div>
     </section>
   );

@@ -13,12 +13,13 @@ export default component$(() => {
   return (
     <div class="container">
       <header>
-        <div style="font-size: 1.25rem; font-weight: bold; color: black">
+        <div style="font-size: 1.1rem; font-weight: bold; color: black">
             Andrew Stephen Werner (He/Him)
         </div>
         <div>
             <a href="https://en.wikipedia.org/wiki/Multiple_citizenship">Dual citizen</a> of <a href="https://en.wikipedia.org/wiki/Pledge_of_Allegiance">🇺🇸 USA</a> & <a href="https://en.wikipedia.org/wiki/Croatia">Croatia 🇭🇷</a><br/>
             Technologist & Businessman · <a href="https://en.wikipedia.org/wiki/Independent_voter">Independent voter</a><br/>
+            Cutting expenses · For equitable management<br/>
             <a href="mailto:andrew@andrewwerner.com">andrew@andrewwerner.com</a>
         </div>
       </header>
