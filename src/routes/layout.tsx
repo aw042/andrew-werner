@@ -14,7 +14,7 @@ export default component$(() => {
     <div class="container">
       <header>
         <div style="font-size: 1.1rem; font-weight: bold; color: black">
-            Andrew Stephen Werner (He/Him)
+            <a href="/" style="text-decoration: none; color: inherit;">Andrew Stephen Werner (He/Him)</a>
         </div>
         <div>
             <a href="https://en.wikipedia.org/wiki/Multiple_citizenship">Dual citizen</a> of <a href="https://en.wikipedia.org/wiki/Pledge_of_Allegiance">🇺🇸 USA</a> & <a href="https://en.wikipedia.org/wiki/Croatia">Croatia 🇭🇷</a><br/>
