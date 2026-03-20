@@ -10,6 +10,9 @@ export const BusinessSection = component$(() => {
       <p>
         For archiving, traditional banker’s boxes are not suitable. I prefer 100% cotton paper printed by the <a href="https://www.usa.canon.com/shop/p/maxify-gx4020"><code>Canon GX4020</code></a> with pigment ink (refilling ink tank printers is more affordable than replacing ink cartridges), stored in acid and lignin-free boxes and folders. For sustainable copy paper I prefer sugarcane fiber. <a href="https://www.uline.com/"><code>ULINE</code></a>, <a href="https://www.southworthpaper.com/"><code>Southworth</code></a>, and <a href="https://www.bazicproducts.com/"><code>BAZIC Products</code></a> are great. I trust <a href="https://ironmountain.com"><code>Iron Mountain</code></a> for offsite archiving.
       </p>
-    </section>
+
+      <img src="/images/IMG_2636.png" alt="Corporate structure diagram" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
+      </section>
+
   );
 });
