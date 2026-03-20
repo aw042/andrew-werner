@@ -113,7 +113,7 @@ STATEMENT: UI components shall be authored in Mitosis and compiled to Qwik compo
 [REQUIREMENT]
 UID: REQ_ARCH_06
 TITLE: Vite Module Federation
-STATEMENT: Microfrontends shall be implemented using Vite's module federation capabilities.
+STATEMENT: Microfrontends shall be implemented using Vite's module federation capabilities. Module federation shall be bypassed during Server-Side Rendering (SSR) builds to prevent Rollup resolution errors (e.g., missing __federation_fn_satisfy).
 
 [[/SECTION]]
 
@@ -134,5 +134,10 @@ STATEMENT: All source code, components, and logic shall be written in TypeScript
 UID: REQ_FEAT_03
 TITLE: Privacy-First Browsers
 STATEMENT: The site shall be optimized for and tested in privacy-focused browsers like Brave.
+
+[REQUIREMENT]
+UID: REQ_FEAT_04
+TITLE: JSX Validity and Mitosis
+STATEMENT: All React/Qwik components authored in the Mitosis format shall adhere to strict JSX syntax (no unclosed tags, escaped entities where necessary) to ensure proper AST parsing and prevent HTML-encoded output.
 
 [[/SECTION]]

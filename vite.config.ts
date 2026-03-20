@@ -4,13 +4,14 @@ import { qwikCity } from '@builder.io/qwik-city/vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import federation from '@originjs/vite-plugin-federation';
 
-export default defineConfig(() => {
+export default defineConfig(({ command, mode, ssrBuild }) => {
+  const isSsr = ssrBuild || process.argv.includes('--ssr');
   return {
     plugins: [
       qwikCity(),
       qwikVite(),
       tsconfigPaths(),
-      federation({
+      !isSsr && federation({
         name: 'andrew-werner-site',
         filename: 'remoteEntry.js',
         exposes: {

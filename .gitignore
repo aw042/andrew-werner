@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+.env
+
+# Build outputs
+dist/
+server/
+docs/export/
+bazel-*
+build/
+.qwik/
+
+# Misc
+.DS_Store
+*.log
