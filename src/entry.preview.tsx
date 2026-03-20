@@ -1,0 +1,13 @@
+import { createQwikCity } from '@builder.io/qwik-city/middleware/node';
+import qwikCityPlan from '@qwik-city-plan';
+import { manifest } from '@qwik-client-manifest';
+import render from './entry.ssr';
+
+/**
+ * The `qwikCity` function will handle all incoming requests and
+ * route them to the appropriate Qwik City route.
+ */
+const { router, notFound } = createQwikCity({ render, qwikCityPlan, manifest });
+
+export default router;
+export { notFound };
