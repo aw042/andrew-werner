@@ -13,7 +13,7 @@ export default component$(() => {
   return (
     <div class="container">
       <header>
-        <div style="font-size: 1.1rem; font-weight: bold; color: black">
+        <div class="header-name">
             <a href="/" style="text-decoration: none; color: inherit;">Andrew Stephen Werner (He/Him)</a>
         </div>
         <div>
