@@ -81,3 +81,58 @@ TITLE: Subpage: Credentials
 STATEMENT: The website shall have a dedicated page for certifications and honors.
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Architectural Requirements
+
+[REQUIREMENT]
+UID: REQ_ARCH_01
+TITLE: Nix Environment
+STATEMENT: The project shall use Nix to define a reproducible development environment.
+
+[REQUIREMENT]
+UID: REQ_ARCH_02
+TITLE: Bazel Build System
+STATEMENT: The project shall use Bazel for a high-performance, scalable build system.
+
+[REQUIREMENT]
+UID: REQ_ARCH_03
+TITLE: Just Task Runner
+STATEMENT: The project shall use Just as a command-line task runner for common operations.
+
+[REQUIREMENT]
+UID: REQ_ARCH_04
+TITLE: Qwik Framework
+STATEMENT: The project shall use Qwik for the frontend framework, leveraging resumability and SSR/SSG.
+
+[REQUIREMENT]
+UID: REQ_ARCH_05
+TITLE: Mitosis Components
+STATEMENT: UI components shall be authored in Mitosis and compiled to Qwik components.
+
+[REQUIREMENT]
+UID: REQ_ARCH_06
+TITLE: Vite Module Federation
+STATEMENT: Microfrontends shall be implemented using Vite's module federation capabilities.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Feature & Technical Requirements
+
+[REQUIREMENT]
+UID: REQ_FEAT_01
+TITLE: No-JS Compatibility
+STATEMENT: The website shall remain fully functional (content and navigation) in browsers where client-side scripting is disabled.
+
+[REQUIREMENT]
+UID: REQ_FEAT_02
+TITLE: TypeScript Usage
+STATEMENT: All source code, components, and logic shall be written in TypeScript.
+
+[REQUIREMENT]
+UID: REQ_FEAT_03
+TITLE: Privacy-First Browsers
+STATEMENT: The site shall be optimized for and tested in privacy-focused browsers like Brave.
+
+[[/SECTION]]
