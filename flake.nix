@@ -18,7 +18,7 @@
             just
             nodejs_20
             poetry
-            python311
+            python312
             # Add other tools as needed
           ];
 

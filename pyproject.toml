@@ -6,7 +6,7 @@ authors = [
     {name = "Andrew Werner",email = "git@andrewwerner.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "strictdoc (>=0.19.0,<0.20.0)"
 ]
