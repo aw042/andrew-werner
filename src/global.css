@@ -26,6 +26,8 @@ header {
     margin-bottom: 3rem;
     font-size: 0.95rem;
     line-height: 1.5;
+    overflow-x: auto;
+    white-space: nowrap;
 }
 
 .header-name {
@@ -36,10 +38,7 @@ header {
 
 @media (max-width: 480px) {
     header {
-        font-size: 0.75rem;
-    }
-    .header-name {
-        font-size: 0.95rem;
+        font-size: 0.85rem;
     }
 }
 
