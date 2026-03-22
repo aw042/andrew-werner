@@ -40,11 +40,7 @@ header {
 
 @media (max-width: 480px) {
     header {
-        font-size: 0.85rem;
-    }
-
-    section {
-        padding: 1.5rem 1rem;
+        font-size: 0.95rem;
     }
 }
 
