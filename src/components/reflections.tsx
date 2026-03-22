@@ -2,6 +2,7 @@ import { component$ } from '@builder.io/qwik';
 
 export const ReflectionsSection = component$(() => {
   return (
+    <>
     <section>
       <h2>Personal Reflections</h2>
       <div class="centered-wrapper">
@@ -33,5 +34,6 @@ export const ReflectionsSection = component$(() => {
     <div class="centered-wrapper">
       <p>✞</p>
     </div>
+    </>
   );
 });
