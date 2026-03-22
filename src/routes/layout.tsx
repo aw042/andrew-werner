@@ -12,7 +12,7 @@ export default component$(() => {
           Technologist &amp; Businessman · <a href="https://en.wikipedia.org/wiki/Independent_voter">Independent voter</a><br />
           Cutting expenses · For <a href="https://en.wikipedia.org/wiki/Equity_theory">equitable management</a><br />
           <a href="mailto:andrew@andrewwerner.com">andrew@andrewwerner.com</a> · <a href="tel:+16157689920">+1 (615) 768-9920</a><br />
-          <p style="text-decoration:bold; font-size:1.5rem;"><a href="https://en.wikipedia.org/wiki/Fleuron_(typography)" style="text-decoration:none;">❦</a></p>
+          <p style="font-weight:bold; font-size:1.5rem;"><a href="https://en.wikipedia.org/wiki/Fleuron_(typography)" style="text-decoration:none; text-color:var(--text-color);">❦</a></p>
         </div>
       </header>
       <main>
