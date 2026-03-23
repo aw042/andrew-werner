@@ -14,7 +14,7 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Infrastructure & Automation</h3>
-                <p>Declarative provisioning of private cloud.</p>
+                <p>Notes on private cloud design.</p>
             </div>
             <a href="/cloud">Read More →</a>
         </div>
@@ -22,7 +22,7 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Technical Expertise</h3>
-                <p>Specialized proficiencies in Linux, Kubernetes, security and AI tools.</p>
+                <p>Linux, Kubernetes, security and AI tools.</p>
             </div>
             <a href="/it-expertise">Read More →</a>
         </div>
