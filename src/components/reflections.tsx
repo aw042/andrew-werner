@@ -29,9 +29,9 @@ export const ReflectionsSection = component$(() => {
 
           <p>I think we have free will and agency just it’s whether or not we’re tuned into the higher purpose and God. Since the fall, we are in the world of the noisy colorful TV trying to adjust our ontological antennae with our hermeneutics to tune into the clean signal like trying to peer backwards from the rainbow to the light refracted through a prism, His divine illumination that lights the lanterns of our hearts which are chiseled through contrition. Where we are broken is where the light shines through.</p>
 
-          <div class="centered-wrapper">
-              <img src="/images/tv.gif" alt="tv" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
-              <img src="/images/sunshine.gif" alt="sunshine" style={{ width: '100%', height: 'auto', borderRadius: '12px', margin: '1.5rem 0' }} />
+          <div class="centered-wrapper" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', margin: '1.5rem 0' }}>
+              <img src="/images/tv.gif" alt="tv" style={{ width: '100%', height: 'auto', borderRadius: '12px' }} />
+              <img src="/images/sunshine.gif" alt="sunshine" style={{ width: '100%', height: 'auto', borderRadius: '12px' }} />
           </div>
 
           <p style="text-align:center; font-size:1.5rem;">❀</p>
