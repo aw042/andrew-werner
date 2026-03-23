@@ -14,7 +14,7 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Infrastructure & Automation</h3>
-                <p>Declarative private cloud work.</p>
+                <p>Declarative provisioning of private cloud.</p>
             </div>
             <a href="/cloud">Read More →</a>
         </div>
