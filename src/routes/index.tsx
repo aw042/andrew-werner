@@ -62,7 +62,6 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Credentials</h3>
-                <p>Professional certifications, honors, and a commitment to service.</p>
             </div>
             <a href="/credentials">Read More →</a>
         </div>
