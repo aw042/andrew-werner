@@ -6,7 +6,7 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Strategy & Administration</h3>
-                <p>Modern business strategies, creator economy insights, and administrative tools.</p>
+                <p>Business strategies, creator economy insights, and administrative tools.</p>
             </div>
             <a href="/business">Read More →</a>
         </div>
