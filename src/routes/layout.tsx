@@ -11,7 +11,8 @@ export default component$(() => {
           <a href="https://en.wikipedia.org/wiki/Multiple_citizenship">Dual citizen</a> of <a href="https://en.wikipedia.org/wiki/Pledge_of_Allegiance">🇺🇸 USA</a> &amp; <a href="https://en.wikipedia.org/wiki/Croatia">Croatia 🇭🇷</a><br />
           Technologist &amp; Businessman · <a href="https://en.wikipedia.org/wiki/Independent_voter">Independent voter</a><br />
           Cutting expenses · For <a href="https://en.wikipedia.org/wiki/Equity_theory">equitable management</a><br />
-          <a href="mailto:andrew@andrewwerner.com">andrew@andrewwerner.com</a> · <a href="tel:+16157689920">+1 (615) 768-9920</a><br />
+          <a href="tel:+16157689920">+1 (615) 768-9920</a><br />
+          <a href="mailto:andrew@andrewwerner.com">andrew@andrewwerner.com</a><br />
           <p style="font-size:1.5rem;"><a href="https://en.wikipedia.org/wiki/Fleuron_(typography)" style="text-decoration:none; color:var(--text-color);">❦</a></p>
         </div>
       </header>
