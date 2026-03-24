@@ -20,7 +20,7 @@ body {
     color: var(--text-color);
     line-height: 1.6;
     margin: 0;
-    padding: 3rem 1.25rem;
+    padding: 3rem 1.35rem;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
