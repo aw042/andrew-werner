@@ -28,8 +28,8 @@ body {
 }
 
 header {
-    /* Clamps between 0.95rem and 1.1rem based on screen width */
-    font-size: clamp(0.95rem, 0.8rem + 1vw, 1.1rem);
+    /* Clamps between 0.85rem and 1.1rem based on screen width */
+    font-size: clamp(0.85rem, 0.8rem + 1vw, 1.1rem);
     
     /* Smoothly scales the margin from 3rem (mobile) to 4rem (desktop) */
     margin-bottom: clamp(3rem, 2rem + 3vw, 4rem); 
@@ -41,8 +41,8 @@ header {
 }
 
 .header-name {
-    /* Clamps between 1.1rem and 1.25rem */
-    font-size: clamp(1.1rem, 0.9rem + 1.5vw, 1.25rem);
+    /* Clamps between 1rem and 1.25rem */
+    font-size: clamp(1rem, 0.95rem + 1.5vw, 1.25rem);
     
     font-weight: 600;
     color: var(--heading-color);
