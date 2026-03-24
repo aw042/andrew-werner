@@ -8,9 +8,14 @@
     --border-color: #9e3a3a;
 }
 
+html, body {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 body {
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    font-size: 0.95rem;
+    font-size: 0.85rem;
     background-color: var(--bg-color);
     color: var(--text-color);
     line-height: 1.6;
@@ -28,12 +33,9 @@ body {
 }
 
 header {
-    /* Clamps between 0.85rem and 1.1rem based on screen width */
-    font-size: clamp(0.85rem, 0.8rem + 1vw, 1.1rem);
-    
-    /* Smoothly scales the margin from 3rem (mobile) to 4rem (desktop) */
+    /* Keep the regular text slightly constrained so it doesn't overpower */
+    font-size: clamp(0.95rem, 0.85rem + 0.5vw, 1.1rem);
     margin-bottom: clamp(3rem, 2rem + 3vw, 4rem); 
-    
     text-align: center;
     line-height: 1.6;
     overflow-wrap: break-word;
@@ -41,13 +43,13 @@ header {
 }
 
 .header-name {
-    /* Clamps between 1rem and 1.25rem */
-    font-size: clamp(1rem, 0.95rem + 1.5vw, 1.25rem);
-    
+    /* Boost the name size so it acts as a true, dominant heading */
+    font-size: clamp(1.25rem, 1.1rem + 1.5vw, 1.6rem);
     font-weight: 600;
     color: var(--heading-color);
     letter-spacing: -0.02em;
 }
+
 
 header p,
 header div {
