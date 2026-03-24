@@ -34,7 +34,7 @@ body {
 
 header {
     /* Keep the regular text slightly constrained so it doesn't overpower */
-    font-size: clamp(0.9rem, 0.8rem + 0.5vw, 1rem);
+    font-size: clamp(0.9rem, 0.8rem + 0.5vw, 1.1rem);
     margin-bottom: clamp(3rem, 2rem + 3vw, 4rem); 
     text-align: center;
     line-height: 1.6;
@@ -44,7 +44,7 @@ header {
 
 .header-name {
     /* Boost the name size so it acts as a true, dominant heading */
-    font-size: clamp(1.25rem, 1.1rem + 1.5vw, 1.5rem);
+    font-size: clamp(1.25rem, 1.1rem + 1.5vw, 1.6rem);
     font-weight: 600;
     color: var(--heading-color);
     letter-spacing: -0.02em;
