@@ -13,7 +13,7 @@ export default component$(() => {
           Cutting expenses · For <a href="https://en.wikipedia.org/wiki/Equity_theory">equitable management</a><br />
           <a href="tel:+16157689920">+1 (615) 768-9920</a><br />
           <a href="mailto:andrew@andrewwerner.com">andrew@andrewwerner.com</a><br />
-          <p style="font-size:1.5rem;"><a href="https://en.wikipedia.org/wiki/Fleuron_(typography)" style="text-decoration:none; color:#9E3A3A;);">❦</a></p>
+          <p style="font-size:2.5rem;"><a href="https://en.wikipedia.org/wiki/Fleuron_(typography)" style="text-decoration:none; color:#9E3A3A;);">❦</a></p>
         </div>
       </header>
       <main>
