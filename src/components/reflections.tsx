@@ -44,11 +44,11 @@ export const ReflectionsSection = component$(() => {
 
           <p>Every possibility is only a series of events away and time is simply a measurement. I am thankful that I am fortunate to have intelligent and loving friends, family, and a home.</p>
 
-          <p style="text-align:center; font-size:1.5rem;"><a href="https://en.wikipedia.org/wiki/Luther_rose" style="text-decoration:none; color:var(--text-color);">❀</a></p>
+          <p style="text-align:center; font-size:2.5rem;"><a href="https://en.wikipedia.org/wiki/Luther_rose" style="text-decoration:none; color:var(--text-color);">❀</a></p>
 
         </div>
       </section>
-      <p style="text-align:center; font-size:1.5rem;">✞</p>
+      <p style="text-align:center; font-size:2.5rem;">✞</p>
     </>
   );
 });
