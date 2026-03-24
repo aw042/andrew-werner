@@ -97,7 +97,7 @@ h3 {
 code {
     background-color: var(--code-bg);
     color: var(--heading-color);
-    padding: 0.075rem 0.3rem;
+    padding: 0.07rem 0.3rem;
     border-radius: 6px;
     font-size: 0.875em;
     font-family: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace;
