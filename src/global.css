@@ -37,10 +37,17 @@ header {
 }
 
 .header-name {
-    font-size: 0.95rem;
+    font-size: 1.25rem;
     font-weight: 600;
     color: var(--heading-color);
     letter-spacing: -0.02em;
+}
+
+@media (max-width: 480px) {
+    header {
+        font-size: 0.95rem;
+        margin-bottom: 3rem;
+    }
 }
 
 header p,
