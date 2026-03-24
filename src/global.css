@@ -34,7 +34,7 @@ body {
 
 header {
     /* Keep the regular text slightly constrained so it doesn't overpower */
-    font-size: clamp(0.95rem, 0.85rem + 0.5vw, 1.1rem);
+    font-size: clamp(0.85rem, 0.85rem + 0.5vw, 1.1rem);
     margin-bottom: clamp(3rem, 2rem + 3vw, 4rem); 
     text-align: center;
     line-height: 1.6;
