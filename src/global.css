@@ -101,7 +101,7 @@ code {
     border-radius: 6px;
     font-size: 0.875em;
     font-family: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace;
-    border: 0.5px solid var(--border-color);
+    border: 0.75px solid var(--border-color);
 }
 
 a {
