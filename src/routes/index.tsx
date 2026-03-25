@@ -3,6 +3,15 @@ import { component$ } from '@builder.io/qwik';
 export default component$(() => {
   return (
     <div class="grid">
+
+        <div class="card">
+            <div>
+                <h3>Advocacy & Outlook</h3>
+                <p>Perspectives on healthcare, society, free markets, and taxes.</p>
+            </div>
+            <a href="/advocacy">Read More →</a>
+        </div>
+      
         <div class="card">
             <div>
                 <h3>Strategy & Administration</h3>
@@ -45,10 +54,9 @@ export default component$(() => {
 
         <div class="card">
             <div>
-                <h3>Advocacy & Outlook</h3>
-                <p>Perspectives on healthcare, society, free markets, and taxes.</p>
+                <h3>Credentials</h3>
             </div>
-            <a href="/advocacy">Read More →</a>
+            <a href="/credentials">Read More →</a>
         </div>
 
         <div class="card">
@@ -57,13 +65,6 @@ export default component$(() => {
                 <p>Philosophical notes on faith, collaboration, and our environment.</p>
             </div>
             <a href="/reflections">Read More →</a>
-        </div>
-
-        <div class="card">
-            <div>
-                <h3>Credentials</h3>
-            </div>
-            <a href="/credentials">Read More →</a>
         </div>
     </div>
   );
