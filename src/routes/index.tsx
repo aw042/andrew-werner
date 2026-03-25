@@ -46,7 +46,7 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Advocacy & Outlook</h3>
-                <p>Perspectives on healthcare, free markets, taxes, and governance.</p>
+                <p>Perspectives on healthcare, free markets, taxes, and society.</p>
             </div>
             <a href="/advocacy">Read More →</a>
         </div>
