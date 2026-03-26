@@ -48,6 +48,8 @@ export const ReflectionsSection = component$(() => {
 
           <p><a href="https://en.wikipedia.org/wiki/Carlo_Acutis">Carlo Acutis</a>’ website <a href="https://www.miracolieucaristici.org/en/liste/list.html">miracolieucaristici.org</a> made me believe in miracles, and his naming of the <a href="https://en.wikipedia.org/wiki/Eucharist">Eucharist</a> the <a href="https://www.carloacutis.com/en/association/preghiera-ufficiale">“Highway to Heaven”</a> makes me smile. I think about Michael Slote’s <a href="https://bookshop.org/p/books/from-enlightenment-to-receptivity-rethinking-our-values-professor-of-ethics-michael-slote/0aa1edc130489181?ean=9780190649647&next=t">From Enlightenment to Receptivity</a> when I receive communion. I know the <a href="https://en.wikipedia.org/wiki/Anointing_of_the_sick_in_the_Catholic_Church">anointing of the sick</a> to be respected and the history of <a href="https://en.wikipedia.org/wiki/Anthony_of_Kiev">Anthony of Kiev</a> to be real (I think God wills us to see [and hear] demons as signs to get our lives in order), and I am amazed that <a href="https://en.wikipedia.org/wiki/Joseph_of_Cupertino">Joseph of Cupertino</a> really levitated.</p>
 
+          <img src="/images/IMG_6423.jpeg" alt="sunshine" style={{ width: '100%', height: 'auto', borderRadius: '12px' }} />
+
           <p>Every possibility is only a series of events away and time is simply a measurement. I am thankful that I am fortunate to have intelligent and loving friends, family, and a home.</p>
 
           <p style="text-align:center; font-size:2rem;"><a href="https://en.wikipedia.org/wiki/Luther_rose" style="text-decoration:none; color:var(--text-color);">❀</a></p>
