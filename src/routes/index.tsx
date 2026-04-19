@@ -19,21 +19,21 @@ export default component$(() => {
             </div>
             <a href="/business">Read More →</a>
         </div>
-
-        <div class="card">
-            <div>
-                <h3>Infrastructure & Automation</h3>
-                <p>Notes on private cloud design.</p>
-            </div>
-            <a href="/cloud">Read More →</a>
-        </div>
-
+      
         <div class="card">
             <div>
                 <h3>Software Engineering</h3>
                 <p>Polyglot programming philosophies. I like Elixir, Haskell, Python, Fortran, Coalton, high assurance Rust, SYCL, and Chisel.</p>
             </div>
             <a href="/programming">Read More →</a>
+        </div>
+      
+        <div class="card">
+            <div>
+                <h3>Infrastructure & Automation</h3>
+                <p>Notes on private cloud design.</p>
+            </div>
+            <a href="/cloud">Read More →</a>
         </div>
       
         <div class="card">
