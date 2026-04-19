@@ -23,7 +23,7 @@ export default component$(() => {
         <div class="card">
             <div>
                 <h3>Software Engineering</h3>
-                <p>Polyglot programming thoughts — I like Elixir, Haskell, Python, Fortran, Coalton, Go, high assurance Rust, SYCL, and Chisel.</p>
+                <p>Polyglot programming thoughts — Elixir, Haskell, Python, Fortran, Coalton, Go, high assurance Rust, SYCL, and Chisel.</p>
             </div>
             <a href="/programming">Read More →</a>
         </div>
