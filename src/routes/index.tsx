@@ -30,18 +30,18 @@ export default component$(() => {
 
         <div class="card">
             <div>
+                <h3>Software Engineering</h3>
+                <p>Polyglot programming philosophies. I like Elixir, Haskell, Python, Fortran, Coalton, high assurance Rust, SYCL, and Chisel.</p>
+            </div>
+            <a href="/programming">Read More →</a>
+        </div>
+      
+        <div class="card">
+            <div>
                 <h3>Technical Expertise</h3>
                 <p>Linux, Kubernetes, security and AI tools.</p>
             </div>
             <a href="/it-expertise">Read More →</a>
-        </div>
-
-        <div class="card">
-            <div>
-                <h3>Software Engineering</h3>
-                <p>Polyglot programming philosophies, from Go and Python to Ada and Rust.</p>
-            </div>
-            <a href="/programming">Read More →</a>
         </div>
 
         <div class="card">
