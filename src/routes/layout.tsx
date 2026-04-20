@@ -14,7 +14,7 @@ export default component$(() => {
           <a href="tel:+16157689920">+1 (615) 768-9920</a><br />
           <a href="mailto:andrew@andrewwerner.com">andrew@andrewwerner.com</a><br />
           <p style="font-size:2rem;"><a href="https://en.wikipedia.org/wiki/Fleuron_(typography)" style="text-decoration:none; color:#9E3A3A;);">❦</a></p>
-          <p style="font-family: Georgia, serif; font-style: italic;">Someone has to care enough to connect the dots — between science and faith, between business and justice, between what is and what could be. I've spent years doing that work and I leave it here freely, for you. Not because I have all the answers, but because I believe the questions are worth your time. Whoever you are, you are more capable than you know, and the world needs what only you can do with what you learn.</p>
+          <p style="font-family: Georgia, serif; font-style: italic;">Someone has to care enough to connect the dots — between science and faith, between business and justice, between what is and what could be. I've spent years doing that work and I leave it here freely, for you. Not because I have all the answers, but because I believe the questions are worth your time. Whoever you are, you are more capable than you know. I hope to inspire you to share what only you can do with what you learn.</p>
           <p><a href="/documents"><code>My Documents</code></a></p>
         </div>
       </header>
