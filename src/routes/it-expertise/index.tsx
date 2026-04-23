@@ -1,6 +1,6 @@
 import { component$ } from '@builder.io/qwik';
 import type { DocumentHead } from '@builder.io/qwik-city';
-import { ITExpertiseSection } from '../../components/it-expertise';
+import { ExpertiseSection } from '../../components/expertise';
 
 export default component$(() => {
   return (
@@ -8,7 +8,7 @@ export default component$(() => {
       <nav class="nav-back">
         <a href="/">← Back to Home</a>
       </nav>
-      <ITExpertiseSection />
+      <ExpertiseSection />
     </>
   );
 });
