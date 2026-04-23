@@ -54,7 +54,7 @@ export const ReflectionsSection = component$(() => {
             <img src="/images/IMG_6423.jpeg" alt="desiderata" style={{ width: '100%', height: 'auto', borderRadius: '12px' }} />
           </div>
 
-          <p style="text-align:center;">Every possibility is only a series of events away and time is simply a measurement. I am thankful that I am fortunate to have intelligent and loving friends, family, and a home.</p>
+          <p style="text-align:center;">Every possibility is only a series of events away. I am thankful that I am fortunate to have intelligent and loving friends, family, and a home.</p>
 
           <p style="text-align:center; font-size:2rem;"><a href="https://en.wikipedia.org/wiki/Luther_rose" style="text-decoration:none; color:var(--text-color);">❀</a></p>
 
