@@ -42,7 +42,7 @@ export const BookReviewsSection = component$(() => {
         {bookReviews.map((book) => (
           <li key={book.slug}>
             <a href={`/book-reviews/${book.slug}`}>{book.title}</a>
-            {book.author && <span> — {book.author}</span>}
+            <br />{book.author && <span> — {book.author}</span>}
           </li>
         ))}
       </ul>
