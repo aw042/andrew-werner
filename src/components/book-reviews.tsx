@@ -2,14 +2,34 @@ import { component$ } from '@builder.io/qwik';
 
 export const bookReviews = [
   {
+    slug: 'freaks-of-fortune',
+    title: 'Freaks of Fortune: The Emerging World of Capitalism and Risk in America',
+    author: 'Jonathan Levy',
+  },
+  {
     slug: 'risk-society',
     title: 'Risk Society',
     author: 'Ulrich Beck',
   },
   {
-    slug: 'freaks-of-fortune',
-    title: 'Freaks of Fortune: The Emerging World of Capitalism and Risk in America',
-    author: 'Jonathan Levy',
+    slug: 'investing-in-the-triple-bottom-line',
+    title: 'Research Handbook of Investing in the Triple Bottom Line',
+    author: 'Sabri Boubaker, Douglas Cumming, and Duc Khuong Nguyen',
+  },
+  {
+    slug: 'politics-of-difference',
+    title: 'Politics of Difference: Epistemologies of peace',
+    author: 'Hartmut Behr',
+  },
+  {
+    slug: 'reputation-analytics',
+    title: 'Reputation Analytics: Public Opinion for Companies',
+    author: 'Daniel Diermeir',
+  },
+  {
+    slug: 'impact-banker',
+    title: "Impact Banker: An eleventh generation view from the partners' room",
+    author: 'Alexander Hoare',
   },
 ];
 
