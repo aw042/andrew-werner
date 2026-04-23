@@ -32,7 +32,7 @@ export default component$(() => {
         <Slot />
       </main>
       <footer style="text-align: center; margin-top: 4rem; padding-bottom: 2rem;">
-        {(isHome || isReflections) && (
+        {isReflections && (
           <p style="font-family: Georgia, serif; font-style: italic;">Pray like it all depends on God and work like it all depends on us.</p>
         )}
         <p>#1259<br />1201 Kings Highway STE 2<br />Fairfield, CT 06824 United States</p>
