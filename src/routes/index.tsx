@@ -1,4 +1,5 @@
 import { component$ } from '@builder.io/qwik';
+import type { DocumentHead } from '@builder.io/qwik-city';
 
 export default component$(() => {
   return (
@@ -69,3 +70,21 @@ export default component$(() => {
     </div>
   );
 });
+
+export const head: DocumentHead = {
+  title: 'Andrew Stephen Werner',
+  meta: [
+    {
+      name: 'description',
+      content: 'Andrew Stephen Werner - Technologist & Businessman',
+    },
+    {
+      property: 'og:title',
+      content: 'Andrew Stephen Werner',
+    },
+    {
+      property: 'og:description',
+      content: 'Technologist & Businessman',
+    },
+  ],
+};

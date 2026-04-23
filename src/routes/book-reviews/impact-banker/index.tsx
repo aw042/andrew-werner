@@ -1,4 +1,5 @@
 import { component$ } from '@builder.io/qwik';
+import type { DocumentHead } from '@builder.io/qwik-city';
 import { ImpactBankerReview } from '../../../components/book-reviews/impact-banker';
 
 export default component$(() => {
@@ -11,3 +12,13 @@ export default component$(() => {
     </>
   );
 });
+
+export const head: DocumentHead = {
+  title: 'Book Review: Impact Banker - Andrew Stephen Werner',
+  meta: [
+    {
+      property: 'og:title',
+      content: 'Book Review of Impact Banker',
+    },
+  ],
+};

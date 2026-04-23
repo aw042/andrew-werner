@@ -1,4 +1,5 @@
 import { component$ } from '@builder.io/qwik';
+import type { DocumentHead } from '@builder.io/qwik-city';
 import { PoliticsOfDifferenceReview } from '../../../components/book-reviews/politics-of-difference';
 
 export default component$(() => {
@@ -11,3 +12,13 @@ export default component$(() => {
     </>
   );
 });
+
+export const head: DocumentHead = {
+  title: 'Book Review: Politics of Difference - Andrew Stephen Werner',
+  meta: [
+    {
+      property: 'og:title',
+      content: 'Book Review of Politics of Difference',
+    },
+  ],
+};
