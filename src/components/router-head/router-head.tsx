@@ -33,9 +33,9 @@ export const RouterHead = component$(() => {
       ))}
       
       <meta property="og:type" content="website" />
-      <meta property="og:image" content="/social-share.png" />
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:image" content="/social-share.png" />
+      <meta property="og:image" content="/social-share-square.png" />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:image" content="/social-share-square.png" />
     </>
   );
 });
