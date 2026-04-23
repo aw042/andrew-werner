@@ -31,6 +31,11 @@ export const bookReviews = [
     title: "Impact Banker: An eleventh generation view from the partners' room",
     author: 'Alexander Hoare',
   },
+  {
+    slug: 'liquidated',
+    title: 'Liquidated: An Ethnography of Wall Street',
+    author: 'Karen Ho',
+  },
 ];
 
 export const BookReviewsSection = component$(() => {
