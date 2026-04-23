@@ -20,9 +20,11 @@ export const RouterHead = component$(() => {
       <link rel="apple-touch-icon" href="/favicon.png" />
       <link rel="manifest" href="/manifest.json" />
 
-      {head.meta.map((m) => (
-        <meta key={m.key} {...m} />
-      ))}
+      {head.meta
+        .filter((m) => m.name !== 'description' && m.property !== 'og:description')
+        .map((m) => (
+          <meta key={m.key} {...m} />
+        ))}
 
       {head.links.map((l) => (
         <link key={l.key} {...l} />
@@ -33,9 +35,7 @@ export const RouterHead = component$(() => {
       ))}
       
       <meta property="og:type" content="website" />
-      <meta property="og:image" content="/social-share-square.png" />
       <meta name="twitter:card" content="summary" />
-      <meta name="twitter:image" content="/social-share-square.png" />
     </>
   );
 });
