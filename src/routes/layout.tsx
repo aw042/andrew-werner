@@ -22,7 +22,7 @@ export default component$(() => {
           
           {isHome && (
             <>
-              <p style="font-family: Georgia, serif; font-style: italic;">Someone has to care enough to connect the dots — between science and faith, between business and justice, between what is and what could be. I've spent years doing that work and I leave it here freely, for you. Not because I have all the answers, but because I believe the questions are worth your time. Whoever you are, you are more capable than you know. I hope to inspire you to share what only you can do with what you learn.</p>
+              <p style="font-family: Georgia, serif; font-style: italic;">I grew up in a very secular household with a public school science teacher mother and an IT risk manager father. Someone has to care enough to connect the dots — between science and faith, between business and justice, between what is and what could be. I've spent years doing that work and I leave it here freely, for you. Not because I have all the answers, but because I believe the questions are worth your time. Whoever you are, you are more capable than you know. I hope to inspire you to share what only you can do with what you learn.</p>
               <p><a href="/book-reviews"><code>Book Reviews</code></a>&nbsp;&nbsp;&nbsp;<a href="/documents"><code>My Documents</code></a></p>
             </>
           )}
