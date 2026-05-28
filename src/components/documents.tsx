@@ -11,7 +11,7 @@ export const DocumentsSection = component$(() => {
       </ul>
       <h2>My Ideas</h2>
       <ul>
-        <li>Wi-Fi Sensing for Vehicle Operator Assistance and Autonomous Transportation</li>
+        <li>Wi-Fi Sensing for Vehicle Operator Assistance and Autonomous Transportation (5/26/2026)</li>
       </ul>
     </section>
   );
