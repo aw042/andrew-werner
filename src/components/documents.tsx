@@ -9,6 +9,10 @@ export const DocumentsSection = component$(() => {
         <li><a href="/documents/anthropology-of-commerce.pdf">Anthropology of Commerce</a></li>
         <li><a href="/documents/microfarm.pdf">Microfarm</a></li>
       </ul>
+      <h2>My Ideas</h2>
+      <ul>
+        <li>Wi-Fi Sensing for Vehicle Operator Assistance and Autonomous Transportation</li>
+      </ul>
     </section>
   );
 });
