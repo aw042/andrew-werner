@@ -37,7 +37,6 @@ export default component$(() => {
         )}
         <p>#1259<br />1201 Kings Highway STE 2<br />Fairfield, CT 06824 United States</p>
         <p style="font-size: 1rem;">This work is marked <a href="https://creativecommons.org/publicdomain/zero/1.0/" style="color:#9E3A3A">CC0 1.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;" /><img src="https://mirrors.creativecommons.org/presskit/icons/zero.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;" /></p>
-        <p>If you want, you may support me on <a href="https://ko-fi.com/andrewstephenwerner">Ko-Fi☕️</a></p>
         <p>:)</p>
       </footer>
     </div>
