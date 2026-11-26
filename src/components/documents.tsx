@@ -6,7 +6,7 @@ export const DocumentsSection = component$(() => {
       <h2>My Documents</h2>
       <p>A collection of writings, notes, and resources meant to be shared.</p>
       <ul>
-        <li><a href="/docuemnts/FoundryTS_Structural_API_Grammar.pdf">Ontology Syntax</a></li>
+        <li><a href="/documents/FoundryTS_Structural_API_Grammar.pdf">Ontology Syntax</a></li>
         <li><a href="/documents/anthropology-of-commerce.pdf">Anthropology of Commerce</a></li>
         <li><a href="/documents/microfarm.pdf">Microfarm</a></li>
       </ul>
