@@ -1,4 +1,4 @@
-Moving to Europe. I need 1st amendment + U.S. presence. I need Delaware company to own what I write. This is my non-professional play for this drive. Get your own. This isn't advice this is the story of my life. I may need FBAR. oof.
+Moving to Europe. update: idk anymore here in USA 🇺🇸 for now. I need 1st amendment + U.S. presence. I need Delaware company to own what I write. This is my non-professional play for this drive. Get your own. This isn't advice this is the story of my life. I may need FBAR. oof.
 ```mermaid
 graph TD
     Proton["Proton Pass + SimpleLogin Lifetime (create free account to lock in lifetime subscription option)"] --> Cloaked["Cloaked.com Business Plan (Annual)"]
